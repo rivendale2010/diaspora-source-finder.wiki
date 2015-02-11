@@ -6,7 +6,7 @@ If you like to jump to the #diaspora pod, #redmatix hub or #friendica node that 
 
 **It’s a one step setup.**
 
-* Go here and clip the one line script. Copy the entire line. Create a bookmark in your browser bar entering that line for the target. Give it an appropriate name like “findSource”
+* Go [here](https://github.com/rivendale2010/diaspora-source-finder/wiki/diaspora-source-finder-bookmarklet) and clip the one line script. Copy the entire line. Create a bookmark in your browser bar entering that line for the target. Give it an appropriate name like “findSource”
 
 **Thats it!**
 

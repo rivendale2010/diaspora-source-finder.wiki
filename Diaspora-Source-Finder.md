@@ -1,4 +1,3 @@
-Welcome to the diaspora-source-finder wiki!
 
 **Do you like to pod hop?**
 

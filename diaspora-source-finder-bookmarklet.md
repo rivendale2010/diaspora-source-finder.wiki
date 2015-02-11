@@ -1,1 +1,1 @@
-`javascript:window.location.href = 'http://www.diapod.net/findsource?startUrl='+encodeURIComponent(window.location.href);void 0;`
+    javascript:window.location.href = 'http://www.diapod.net/findsource?startUrl='+encodeURIComponent(window.location.href);void 0;
